@@ -1,0 +1,7 @@
+{
+  "name": "No Overview Search",
+  "description": "Completely disables search in the overview: no search bar, no type to search, no search key.",
+  "uuid": "no-overview-search@pbg4444",
+  "shell-version": ["50", "51"],
+  "url": "https://github.com/Pbg4444/no-overview-search"
+}
